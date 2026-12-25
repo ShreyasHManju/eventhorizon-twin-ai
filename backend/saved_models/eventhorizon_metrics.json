@@ -1,0 +1,38 @@
+{
+  "primary_model": "XGBoost Gradient Boosted Trees (XGBoost 3.x)",
+  "benchmark_model": "NumPy L2 Ridge Regression Baseline",
+  "train_samples": 1200,
+  "test_samples": 300,
+  "xgboost_test_metrics": {
+    "mae": 2.879,
+    "rmse": 3.621,
+    "r2_score": 0.9194,
+    "classification_accuracy": 0.9133,
+    "macro_f1": 0.8487
+  },
+  "benchmark_test_metrics": {
+    "mae": 2.844,
+    "rmse": 3.574,
+    "r2_score": 0.9214,
+    "classification_accuracy": 0.9067,
+    "macro_f1": 0.8787
+  },
+  "feature_importances": {
+    "antecedent_rain_index": 0.5175,
+    "rainfall_24h_mm": 0.1704,
+    "runoff_potential": 0.0892,
+    "historical_flood_index": 0.0458,
+    "topographic_wetness_proxy": 0.044,
+    "drainage_deficit": 0.028,
+    "elevation_m": 0.023,
+    "rainfall_72h_mm": 0.0224,
+    "water_proximity_km": 0.0223,
+    "humidity_pct": 0.015,
+    "rainfall_1h_mm": 0.0088,
+    "slope_deg": 0.0056,
+    "drainage_capacity": 0.0045,
+    "temperature_c": 0.0035
+  },
+  "dataset_note": "Trained on curated Bengaluru hydrological reference benchmark (1,500 samples).",
+  "trained_at": "2026-12-11T16:52:30.404053+00:00"
+}
